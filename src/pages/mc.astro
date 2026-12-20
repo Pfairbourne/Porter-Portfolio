@@ -1,0 +1,64 @@
+---
+import '../styles/global.css';
+// Hidden page: not linked anywhere, noindex, standalone (no desktop bounce).
+const PACK = 'https://github.com/Pfairbourne/Extended-MC-Pack/releases/latest/download/extendedmc.mrpack';
+---
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Extended MC — download and setup</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <style>
+      body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); line-height: 1.6; margin: 0; }
+      main { max-width: var(--max-w-read); margin: 0 auto; padding: var(--s-8) var(--s-5) var(--s-9); }
+      h1 { font-family: var(--font-serif); font-weight: 400; font-size: 3rem; line-height: 1.05; margin: 0 0 var(--s-4); }
+      h1 span { color: var(--accent); }
+      h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.8rem; margin: var(--s-8) 0 var(--s-3); }
+      p { color: var(--ink-2); margin: 0 0 var(--s-4); }
+      .label { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: var(--s-4); }
+      .dl { display: block; text-align: center; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: 1.4rem; padding: var(--s-5) var(--s-5); border-radius: var(--radius-card); margin: var(--s-6) 0 var(--s-2); }
+      .dl:hover { filter: brightness(1.08); }
+      .small { font-size: 0.9rem; color: var(--muted); text-align: center; }
+      ol { padding-left: var(--s-5); color: var(--ink-2); }
+      li { margin-bottom: var(--s-3); }
+      code, kbd { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-elev); border: 1px solid var(--rule); border-radius: 4px; padding: 0.05em 0.4em; }
+      a { color: var(--accent); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="label">Extended MC</div>
+      <h1>Play Extended MC<span>.</span></h1>
+      <p>Extended MC is a big Minecraft mod. It adds Bastian, an AI companion who plays alongside you, villagers who really talk, Sin City, and a round planet to explore. Porter runs a server for it, and this page gets you in.</p>
+
+      <a class="dl" href={PACK}>Download Extended MC</a>
+      <p class="small">About 300 MB. One file ending in <code>.mrpack</code>.</p>
+
+      <h2>Set up</h2>
+      <p>You need your own Microsoft account that owns Minecraft: Java Edition, a Mac or Windows PC, and a microphone for voice chat.</p>
+      <ol>
+        <li>Get the Modrinth App, a free launcher, from <a href="https://modrinth.com/app">modrinth.com/app</a>. It says "beta". That is normal.</li>
+        <li>Open it and sign in with Microsoft using the Steve button.</li>
+        <li>Press <b>+</b>, then <b>Upload a modpack</b>, and pick the file you downloaded above. The app fetches everything else by itself.</li>
+        <li>Press <b>Play</b> and wait. The first start takes a few minutes.</li>
+        <li>On the title screen choose <b>Multiplayer</b>, then <b>Add Server</b>, and type this address: <code>38.46.216.32:25569</code></li>
+        <li>Join. When the game or your Mac asks about the microphone, say yes. Press <kbd>V</kbd> any time to open voice chat settings.</li>
+      </ol>
+
+      <h2>Get on the whitelist</h2>
+      <p>The server only lets in people on Porter's list. Message Porter your exact Minecraft name, then you can join.</p>
+
+      <h2>Updates</h2>
+      <p>When Porter adds more to the mod, download the new file from the button above and load it the same way (<b>+</b>, <b>Upload a modpack</b>). Play the newest one. Your world lives on the server, so nothing you built is lost.</p>
+
+      <h2>Stuck?</h2>
+      <p>Tell Porter whether you are on Mac or Windows and which step you are on.</p>
+    </main>
+  </body>
+</html>
