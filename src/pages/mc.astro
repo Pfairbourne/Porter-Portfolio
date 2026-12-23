@@ -2,6 +2,10 @@
 import '../styles/global.css';
 // Hidden page: not linked anywhere, noindex, standalone (no desktop bounce).
 const PACK = 'https://github.com/Pfairbourne/Extended-MC-Pack/releases/latest/download/extendedmc.mrpack';
+// Change these at every update.
+const VERSION = '1.3.0';
+const DATE = 'December 23, 2026';
+const NAME = 'The Ancient Forest';
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -25,6 +29,13 @@ const PACK = 'https://github.com/Pfairbourne/Extended-MC-Pack/releases/latest/do
       .dl { display: block; text-align: center; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; font-size: 1.4rem; padding: var(--s-5) var(--s-5); border-radius: var(--radius-card); margin: var(--s-6) 0 var(--s-2); }
       .dl:hover { filter: brightness(1.08); }
       .small { font-size: 0.9rem; color: var(--muted); text-align: center; }
+      .update { background: var(--bg-elev); border: 1px solid var(--rule); border-left: 5px solid var(--accent); border-radius: var(--radius-card); padding: var(--s-5); margin: var(--s-6) 0; }
+      .update .label { color: var(--accent); margin-bottom: var(--s-2); }
+      .update h2 { margin: 0 0 var(--s-3); }
+      .update p:last-child { margin-bottom: 0; }
+      .must { color: var(--ink); font-weight: 600; }
+      h3 { font-weight: 600; font-size: 1.05rem; margin: var(--s-5) 0 var(--s-2); }
+      ul { padding-left: var(--s-5); color: var(--ink-2); margin: 0 0 var(--s-4); }
       ol { padding-left: var(--s-5); color: var(--ink-2); }
       li { margin-bottom: var(--s-3); }
       code, kbd { font-family: var(--font-mono); font-size: 0.9em; background: var(--bg-elev); border: 1px solid var(--rule); border-radius: 4px; padding: 0.05em 0.4em; }
@@ -37,7 +48,18 @@ const PACK = 'https://github.com/Pfairbourne/Extended-MC-Pack/releases/latest/do
       <h1>Play Extended MC<span>.</span></h1>
       <p>Extended MC is a big Minecraft mod. It adds Bastian, an AI companion who plays alongside you, villagers who really talk, Sin City, and a round planet to explore. Porter runs a server for it, and this page gets you in.</p>
 
-      <a class="dl" href={PACK}>Download Extended MC</a>
+      <section class="update">
+        <div class="label">New update · {DATE}</div>
+        <h2>Version {VERSION}: {NAME}</h2>
+        <p class="must">Already playing? You need this update to join the server. Older versions can't connect.</p>
+        <ul>
+          <li>A new place to explore: the forest village of Keelhollow, with its own people, a shop and a quest.</li>
+          <li>Three new boats: the canoe, the Outrigger and the Ark.</li>
+          <li>To find it, sail to <code>7392, 75, 2574</code>. If you come in a small boat, swim to the mossy bank and walk in.</li>
+        </ul>
+        <p><a href="#update">How to update</a></p>
+      </section>
+      <a class="dl" href={PACK}>Download Extended MC {VERSION}</a>
       <p class="small">About 300 MB. One file ending in <code>.mrpack</code>.</p>
 
       <h2>Set up</h2>
@@ -54,8 +76,23 @@ const PACK = 'https://github.com/Pfairbourne/Extended-MC-Pack/releases/latest/do
       <h2>Get on the whitelist</h2>
       <p>The server only lets in people on Porter's list. Message Porter your exact Minecraft name, then you can join.</p>
 
-      <h2>Updates</h2>
-      <p>When Porter adds more to the mod, download the new file from the button above and load it the same way (<b>+</b>, <b>Upload a modpack</b>). Play the newest one. Your world lives on the server, so nothing you built is lost.</p>
+      <h2 id="update">How to update</h2>
+      <ol>
+        <li>Close Minecraft.</li>
+        <li>Press the download button above. It always gives you the newest version.</li>
+        <li>In the Modrinth App press <b>+</b>, then <b>Upload a modpack</b>, and pick the new file.</li>
+        <li>Press <b>Play</b> on the new one, not the old one, and add the server address again if it isn't in your list: <code>38.46.216.32:25569</code></li>
+      </ol>
+      <p>The world lives on the server, so nothing you built is lost.</p>
+
+      <h2>Earlier updates</h2>
+      <h3>1.2.0: Durnhold (December 23, 2026)</h3>
+      <ul>
+        <li>Durnhold, the dwarven kingdom, is in the sea at <code>3584, -5632</code>.</li>
+        <li>Cannons are built into the ships, for free.</li>
+        <li>Pirates attack less often.</li>
+        <li>Boat fixes: your ship stays put when you log out at the wheel with a friend aboard, and you're back on deck when you log in.</li>
+      </ul>
 
       <h2>Stuck?</h2>
       <p>Tell Porter whether you are on Mac or Windows and which step you are on.</p>
