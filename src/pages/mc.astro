@@ -3,9 +3,9 @@ import '../styles/global.css';
 // Hidden page: not linked anywhere, noindex, standalone (no desktop bounce).
 const PACK = 'https://github.com/Pfairbourne/Extended-MC-Pack/releases/latest/download/extendedmc.mrpack';
 // Change these at every update.
-const VERSION = '1.6.1';
-const DATE = 'December 26, 2026';
-const NAME = 'Monkeys';
+const VERSION = '1.7.0';
+const DATE = 'December 28, 2026';
+const NAME = 'New Boats and Wild Animals';
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -53,21 +53,28 @@ const NAME = 'Monkeys';
         <h2>Version {VERSION}: {NAME}</h2>
         <p class="must">Already playing? You need this update to join the server. Older versions can't connect. If the game says "Incompatible client! Please use NeoForge", you still have the old pack.</p>
         <ul>
-          <li>Monkeys live in the jungles. Hold out a banana to tame one. Bananas drop now and then when you break jungle leaves.</li>
-          <li>They ride on your shoulder or on your tame animals, come aboard your ship, fetch things and fight for you.</li>
-          <li>Type to them in chat: "monkeys, sit", "monkeys, follow me", "monkeys, attack the zombies", "monkeys, go get bananas", "monkeys, do a backflip".</li>
-          <li>On the server they take only orders you type, for now. They don't listen to your microphone.</li>
-          <li>Right-click one with an empty hand to make it sit or get up. Right-click with a hat to dress it.</li>
-          <li>Wild ones steal hats. Hit the thief once (it doesn't hurt) or give it a banana, and you get yours back.</li>
-          <li>Another player's monkey on you? Swing your arm, or jump in water, to get it off.</li>
-          <li>A new hat slot in your inventory: wear a hat and a helmet at the same time.</li>
-          <li>Before a server restart, take pets, monkeys and armor stands off your boats. They can fall through the deck and get left behind.</li>
-          <li>Another new pack comes with the next big update, planned for Tuesday.</li>
+          <li>Four new boats at the harbour shipwright: Black Gull (the fastest), Twin Tide (doesn't roll), Wave Rider (surfs on waves) and Hornet (one great gun). You can carry them: hit one with nobody aboard and the hold empty, and it comes back to you as an item.</li>
+          <li>Paint your sails. The Sloop, the Crown, the Ark and the pirate brig now have a crafting table, and a stove that does everything a furnace does. All four of the Ark's hatches open.</li>
+          <li>Hire a crew: a villager joins your ship for 5 to 30 emeralds. He stops being a trader for good, so don't hire your best librarian.</li>
+          <li>Sleep in your bunk while a friend steers.</li>
+          <li>Wild animals on the dwarven island: elk, rams, cave bears, boars, eagles and moles. And Wolfsholt, a dwarven hunting town.</li>
+          <li>The Coliseum: an old stone ring on its own island in the open sea, near <code>x -96, z 896</code>. No fights yet.</li>
+          <li>Monkeys fight better: up to three jump on one foe. Wild ones turn up in jungle nobody has explored yet.</li>
+          <li>New, and we're trying it out with you: say your orders to your monkeys out loud. Type <code>/monkeys listen on</code> first. Typing to them always works.</li>
+          <li>Clearer sea, and no more holes in the water at shores, under trees and beside docks.</li>
+          <li>The Globe zooms in closer. The Copper Kingdom's shop is much bigger, and Sin City has a prize shop.</li>
+          <li>Dwarf wars are harder: 2 to 5 trolls in every wave.</li>
+          <li>Keelhollow pays less for many goods.</li>
+          <li>Mended: you no longer swim in through the hull of the Sloop, the Crown, the Ark or the pirate brig, and riders and animals stay on deck when the world loads again.</li>
+          <li>Stuck in the ice? Take in the sail, and she comes off by herself.</li>
         </ul>
+        <h3>Your voice is yours</h3>
+        <p>From this update nobody in the game listens to your voice until you say yes yourself: not companions, villagers, Herobrine, poker players or monkeys. Until now the game listened without asking. Type <code>/voice listen on</code> to say yes and <code>/voice listen off</code> to take it back. One yes, there or with <code>/monkeys listen on</code>, counts for all of them.</p>
+        <p>If you say yes, what you say near them can go to an outside company, ElevenLabs, to be turned into words, and those words can go to Anthropic, an outside AI company, so that they can answer. What you type to them can go to Anthropic too. If you're a child, ask a parent first. Voice chat between players is not changed.</p>
         <p><a href="#update">How to update</a></p>
       </section>
       <a class="dl" href={PACK}>Download Extended MC {VERSION}</a>
-      <p class="small">About 350 MB. One file ending in <code>.mrpack</code>.</p>
+      <p class="small">About 360 MB. One file ending in <code>.mrpack</code>.</p>
 
       <h2>Set up</h2>
       <p>You need your own Microsoft account that owns Minecraft: Java Edition, a Mac or Windows PC, and a microphone for voice chat.</p>
@@ -93,6 +100,16 @@ const NAME = 'Monkeys';
       <p>The world lives on the server, so nothing you built is lost.</p>
 
       <h2>Earlier updates</h2>
+      <h3>1.6.1: Monkeys (December 26, 2026)</h3>
+      <ul>
+        <li>Monkeys live in the jungles. Hold out a banana to tame one. Bananas drop now and then when you break jungle leaves.</li>
+        <li>They ride on your shoulder or on your tame animals, come aboard your ship, fetch things and fight for you.</li>
+        <li>Type to them in chat: "monkeys, sit", "monkeys, follow me", "monkeys, attack the zombies", "monkeys, go get bananas", "monkeys, do a backflip".</li>
+        <li>Right-click one with an empty hand to make it sit or get up. Right-click with a hat to dress it.</li>
+        <li>Wild ones steal hats. Hit the thief once (it doesn't hurt) or give it a banana, and you get yours back.</li>
+        <li>Another player's monkey on you? Swing your arm, or jump in water, to get it off.</li>
+        <li>A new hat slot in your inventory: wear a hat and a helmet at the same time.</li>
+      </ul>
       <h3>1.6.0: Better Ships and Cannons (December 25, 2026)</h3>
       <ul>
         <li>Depth meter: stand at a ship's wheel and see how much water is under her.</li>
