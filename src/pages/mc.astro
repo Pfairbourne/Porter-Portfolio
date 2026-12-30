@@ -3,9 +3,9 @@ import '../styles/global.css';
 // Hidden page: not linked anywhere, noindex, standalone (no desktop bounce).
 const PACK = 'https://github.com/Pfairbourne/Extended-MC-Pack/releases/latest/download/extendedmc.mrpack';
 // Change these at every update.
-const VERSION = '1.8.0';
-const DATE = 'December 28, 2026';
-const NAME = 'Quests, Wind and Smarter Monkeys';
+const VERSION = '1.8.5';
+const DATE = 'December 30, 2026';
+const NAME = 'The New Desert';
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -48,28 +48,22 @@ const NAME = 'Quests, Wind and Smarter Monkeys';
       <h1>Play Extended MC<span>.</span></h1>
       <p>Extended MC is a big Minecraft mod. It adds Bastian, an AI companion who plays alongside you, villagers who really talk, Sin City, and a round planet to explore. Porter runs a server for it, and this page gets you in.</p>
 
-      <p class="must"><strong>The old desert island is going away.</strong> A brand-new desert island is coming to the server, and it will take the place of the old one. That can happen from Friday evening, January 1, on. If you left anything on the old desert island, like chests, boats, animals or a bed, please fetch it by Thursday night, December 31, because everything there will be gone. Please don't log out there from Friday on, either. Everywhere else stays just as it is.</p>
-
       <section class="update">
         <div class="label">New update · {DATE}</div>
         <h2>Version {VERSION}: {NAME}</h2>
         <p class="must">Already playing? You need this update to join the server. Older versions can't connect. If the game says "Incompatible client! Please use NeoForge", you still have the old pack.</p>
+        <img src="/mc-saffra-storm.jpg" alt="Saffra, the harbour city in the new desert, with a sandstorm coming" style="display:block;width:100%;height:auto;border-radius:8px;margin:0 0 var(--s-4);" />
         <ul>
-          <li>Wind: it changes how fast sailing ships go, and it follows the weather. The panel at the wheel shows where it comes from and whether it helps you.</li>
-          <li>Rivers, lakes, ponds and the water under docks and bridges now look like the sea.</li>
-          <li>Notice Boards with jobs. Craft one with planks across the top row, paper across the middle and planks across the bottom. Right-click it to take a job, and bring it back to any notice board when it's done. Press <kbd>U</kbd> for your quest log. You can carry 5 quests.</li>
-          <li>More ways to find quests: torn letters, treasure notes and wanted posters in loot chests. Right-click one to read it.</li>
-          <li>Wanted monsters: a rare one has a name over its head and twice the health. Beat it and take its poster to a notice board to be paid.</li>
-          <li>Companions are smarter. Ask them to hunt an animal for food. They fight back when hit, raise their shields and talk while they work. Look out: monsters now go after them too.</li>
-          <li>The Hero of Durnhold has a name: Kaldur Nightforge. Call him by name to talk to him.</li>
-          <li>Seven new people live in the server's world. Go and talk to them: Sable the Hunter near the start, Maud the Builder on the Seaport quay, Ossian the Wayfinder on Apple Rock, Edda the Chronicler by the Wizard Tower, Garrick the Prospector by a volcano, Dagny the Sellsword at the gate of the Hollow Keep, and Bram the Shepherd on the Cloud Islands.</li>
-          <li>The dwarven priests call healing circles in battle. Stand in the circle to be healed.</li>
-          <li>Monkeys can do much more. Type <code>/monkeys help</code> for the list. Each has its own nature, and two well-fed tame ones can have a baby: give each a banana.</li>
-          <li>Wild monkeys now come to jungles you explored long ago, a few at a time, where you aren't looking.</li>
-          <li>Too noisy? In <b>Options</b>, then <b>Music &amp; Sounds</b>, turn off <b>Villager voices</b> or <b>Other NPC voices</b>. It only changes your own game, and their words still show.</li>
-          <li>When a companion goes down or dies, chat tells you where. If they are only down, sneak and click them to help them up.</li>
-          <li>Mended: a boat stuck in a bank by the sea is slowly carried back out, a leaning ship's deck moves smoothly, the sea geyser carries you up into the sky islands' lagoon, and ocean guardians stay out of Durnhold's sea.</li>
-          <li>Looking for the Black Gull? The harbour shipwright lists the new boats under <b>Timber</b>, not under Ships.</li>
+          <li>A whole new desert island, Khamsin, stands where the old desert island was. Sail to the same place to find it. It came sooner than we said: the old island is already gone, with anything left on it.</li>
+          <li>Saffra, its harbour city, has a market and townspeople who buy and sell.</li>
+          <li>Oryx, fennecs, sandgrouse, storm camels and tortoises live out in the dunes, the salt flats and the red cliffs. Watch the sand: some things swim in it.</li>
+          <li>Sandstorms: when Saffra's bell rings, a storm is coming. Get under a roof, behind a wall, or dig in.</li>
+          <li>The Stormcrown, a great pyramid full of puzzles, traps and old guards, with a queen at the top. To get into the pyramid, climb to the flat deck at the very top. The Queen may be waiting there; if she gets you, you wake up inside with all your things.</li>
+          <li>If you die inside the pyramid, you keep your things and come back at the last shrine you touched. Wear your best armor and bring food. Bring a bow and plenty of arrows into the pyramid. You will want them on the boat ride. Leave your pets at home: that ride is dangerous for them. If a hint on your screen is cut off, set GUI Scale smaller under Options, Video Settings.</li>
+          <li>Slimes live in the bayou by Sin City. Look for them at night: they glow when they have eaten fireflies.</li>
+          <li>Shatter, a broken world, is the next stop after Marble if you travel by the pads. Deep inside, stand in the golden light and jump, and it carries you back up.</li>
+          <li>Mended: zoomed right in, the Globe now keeps the detail of land you have just explored, even after you move away.</li>
+          <li>Seven things now sell for a little less: the deep chart, the dwarven axe, pickaxe, storm pickaxe and sword, the pearl lamppost and the pressure cure.</li>
         </ul>
         <h3>Your voice is yours</h3>
         <p>No character in the game listens to your voice until you say yes yourself: no companion, villager, monkey or anyone else. Type <code>/voice listen on</code> to say yes and <code>/voice listen off</code> to take it back. One yes, there or with <code>/monkeys listen on</code>, counts for all of them.</p>
@@ -77,7 +71,7 @@ const NAME = 'Quests, Wind and Smarter Monkeys';
         <p><a href="#update">How to update</a></p>
       </section>
       <a class="dl" href={PACK}>Download Extended MC {VERSION}</a>
-      <p class="small">About 360 MB. One file ending in <code>.mrpack</code>.</p>
+      <p class="small">About 500 MB. One file ending in <code>.mrpack</code>.</p>
 
       <h2>Set up</h2>
       <p>You need your own Microsoft account that owns Minecraft: Java Edition, a Mac or Windows PC, and a microphone for voice chat.</p>
@@ -103,6 +97,24 @@ const NAME = 'Quests, Wind and Smarter Monkeys';
       <p>The world lives on the server, so nothing you built is lost.</p>
 
       <h2>Earlier updates</h2>
+      <h3>1.8.0: Quests, Wind and Smarter Monkeys (December 28, 2026)</h3>
+      <ul>
+        <li>Wind: it changes how fast sailing ships go, and it follows the weather. The panel at the wheel shows where it comes from and whether it helps you.</li>
+        <li>Rivers, lakes, ponds and the water under docks and bridges now look like the sea.</li>
+        <li>Notice Boards with jobs. Craft one with planks across the top row, paper across the middle and planks across the bottom. Right-click it to take a job, and bring it back to any notice board when it's done. Press <kbd>U</kbd> for your quest log. You can carry 5 quests.</li>
+        <li>More ways to find quests: torn letters, treasure notes and wanted posters in loot chests. Right-click one to read it.</li>
+        <li>Wanted monsters: a rare one has a name over its head and twice the health. Beat it and take its poster to a notice board to be paid.</li>
+        <li>Companions are smarter. Ask them to hunt an animal for food. They fight back when hit, raise their shields and talk while they work. Look out: monsters now go after them too.</li>
+        <li>The Hero of Durnhold has a name: Kaldur Nightforge. Call him by name to talk to him.</li>
+        <li>Seven new people live in the server's world. Go and talk to them: Sable the Hunter near the start, Maud the Builder on the Seaport quay, Ossian the Wayfinder on Apple Rock, Edda the Chronicler by the Wizard Tower, Garrick the Prospector by a volcano, Dagny the Sellsword at the gate of the Hollow Keep, and Bram the Shepherd on the Cloud Islands.</li>
+        <li>The dwarven priests call healing circles in battle. Stand in the circle to be healed.</li>
+        <li>Monkeys can do much more. Type <code>/monkeys help</code> for the list. Each has its own nature, and two well-fed tame ones can have a baby: give each a banana.</li>
+        <li>Wild monkeys now come to jungles you explored long ago, a few at a time, where you aren't looking.</li>
+        <li>Too noisy? In <b>Options</b>, then <b>Music &amp; Sounds</b>, turn off <b>Villager voices</b> or <b>Other NPC voices</b>. It only changes your own game, and their words still show.</li>
+        <li>When a companion goes down or dies, chat tells you where. If they are only down, sneak and click them to help them up.</li>
+        <li>Mended: a boat stuck in a bank by the sea is slowly carried back out, a leaning ship's deck moves smoothly, the sea geyser carries you up into the sky islands' lagoon, and ocean guardians stay out of Durnhold's sea.</li>
+        <li>Looking for the Black Gull? The harbour shipwright lists the new boats under <b>Timber</b>, not under Ships.</li>
+      </ul>
       <h3>1.7.0: New Boats and Wild Animals (December 28, 2026)</h3>
       <ul>
         <li>Four new boats at the harbour shipwright: Black Gull (the fastest), Twin Tide (doesn't roll), Wave Rider (surfs on waves) and Hornet (one great gun). You can carry them: hit one with nobody aboard and the hold empty, and it comes back to you as an item.</li>
